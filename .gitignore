@@ -1,0 +1,41 @@
+# Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data and Models
+data/
+*.pth
+
+# IDE Settings
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Model files
+*.pth
+*.pt
+*.h5
+*.ckpt
+
+# Data/Datasets
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
